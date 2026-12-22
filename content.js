@@ -609,6 +609,53 @@
     src: [S.KWSPLIAB, S.MIDA]
   };
 
+  pages["why-payroll"] = {
+    type: "explain",
+    t: B("When do you need a payroll system?", "Bila anda perlu sistem payroll?"),
+    sum: B("A spreadsheet is fine, until it is not", "Spreadsheet memang cukup, sehingga tidak lagi"),
+    intro: B("A spreadsheet works for a small team. Here is how to tell when it stops being enough.", "Spreadsheet sesuai untuk pasukan kecil. Ini cara untuk tahu bila ia tidak lagi mencukupi."),
+    kw: "payroll system software spreadsheet excel sistem payroll perisian",
+    blocks: [
+      { h: B("A spreadsheet is enough when", "Spreadsheet cukup apabila") },
+      { ul: B([
+        "You pay one or a few employees.",
+        "The pay is the same every month.",
+        "You can check the EPF, SOCSO and EIS amounts and meet the deadlines without rushing."
+      ], [
+        "Anda membayar seorang atau beberapa orang pekerja.",
+        "Gaji sama setiap bulan.",
+        "Anda boleh menyemak jumlah KWSP, PERKESO dan SIP dan menepati tarikh akhir tanpa tergesa-gesa."
+      ]) },
+      { h: B("Think about a payroll system when", "Fikirkan sistem payroll apabila") },
+      { ul: B([
+        "The pay changes every month, for example with overtime, unpaid leave or allowances.",
+        "You miss the deadline for paying salary (the 7th) or contributions (the 15th).",
+        "Payslips and contributions take more of your time than running the business.",
+        "You find mistakes in the sheet after you have paid."
+      ], [
+        "Gaji berubah setiap bulan, contohnya dengan kerja lebih masa, cuti tanpa gaji atau elaun.",
+        "Anda terlepas tarikh akhir membayar gaji (hari ke-7) atau caruman (hari ke-15).",
+        "Slip gaji dan caruman mengambil lebih banyak masa daripada menjalankan perniagaan.",
+        "Anda menjumpai kesilapan dalam lembaran selepas anda membayar."
+      ]) },
+      { h: B("What a payroll system usually does", "Apa yang biasanya dilakukan sistem payroll") },
+      { ul: B([
+        "Works out the pay and the deductions.",
+        "Makes the payslips.",
+        "Shows the contribution amounts for EPF, SOCSO and EIS.",
+        "Keeps the records in one place."
+      ], [
+        "Mengira gaji dan potongan.",
+        "Menyediakan slip gaji.",
+        "Menunjukkan jumlah caruman KWSP, PERKESO dan SIP.",
+        "Menyimpan rekod di satu tempat."
+      ]) },
+      { note: { tone: "info", t: B("Good to know", "Baik anda tahu"), x: B("A system does the sums. You are still the employer, so the deadlines and the duty to pay correctly stay with you. Check the amounts against the {{ref-contrib|rates}}.", "Sistem membuat pengiraan. Anda tetap majikan, jadi tarikh akhir dan tanggungjawab membayar dengan betul kekal pada anda. Semak jumlah dengan {{ref-contrib|kadar}}.") } },
+      { soon: true }
+    ],
+    src: [S.EA, S.MIDA]
+  };
+
   pages["why-nowaiver"] = {
     type: "explain",
     t: B("Why a signed agreement cannot waive the law", "Mengapa perjanjian bertandatangan tidak boleh mengetepikan undang-undang"),
@@ -672,7 +719,7 @@
     "list-exit": { t: B("Someone is absent or leaving", "Pekerja tidak hadir atau mahu berhenti"), intro: B("Unpaid leave, notice and final pay.", "Cuti tanpa gaji, notis dan gaji akhir."), items: ["how-absence", "how-end", "ref-leave", "ref-deadlines"], type: "task" },
     "list-howto": { t: ui.types.howto.t, intro: ui.types.howto.s, items: ["how-register", "how-probation", "step-6", "how-absence", "how-leave", "how-end"], type: "howto" },
     "list-ref": { t: ui.types.ref.t, intro: ui.types.ref.s, items: ["ref-contrib", "ref-work", "ref-leave", "ref-deadlines"], type: "ref" },
-    "list-explain": { t: ui.types.explain.t, intro: ui.types.explain.s, items: ["why-dayone", "why-wages", "why-nowaiver"], type: "explain" },
+    "list-explain": { t: ui.types.explain.t, intro: ui.types.explain.s, items: ["why-dayone", "why-wages", "why-payroll", "why-nowaiver"], type: "explain" },
     "list-template": { t: ui.types.template.t, intro: ui.types.template.s, items: ["tpl-offer", "tpl-checklist"], type: "template" }
   };
 
