@@ -103,7 +103,7 @@
       } else if (b.cta) {
         box.appendChild(el("p", null, [el("a", { class: "btn primary", href: "#" + b.cta.to, text: t(b.cta.t) })]));
       } else if (b.soon) {
-        box.appendChild(el("a", { class: "soon", href: "https://claude.ai/artifact/JXT2rNcQvWgbG2f2UFKzBN", target: "_blank", rel: "noopener noreferrer", style: "text-decoration:none;color:var(--accent);border-style:solid" }, [icon("go"), el("span", { text: t(UI.soon) })]));
+        box.appendChild(el("a", { class: "soon", href: "https://nursakinahrusly-hub.github.io/calquro/", target: "_blank", rel: "noopener noreferrer", style: "text-decoration:none;color:var(--accent);border-style:solid" }, [icon("go"), el("span", { text: t(UI.soon) })]));
       } else if (b.scopeNote) {
         box.appendChild(el("div", { class: "note info" }, [el("p", { text: t(UI.scope) })]));
       } else if (b.offerForm) box.appendChild(offerForm());
@@ -369,7 +369,7 @@
       ]));
     });
     main.appendChild(rows);
-    main.appendChild(el("a", { class: "row calc", href: "https://claude.ai/artifact/JXT2rNcQvWgbG2f2UFKzBN", target: "_blank", rel: "noopener noreferrer" }, [
+    main.appendChild(el("a", { class: "row calc", href: "https://nursakinahrusly-hub.github.io/calquro/", target: "_blank", rel: "noopener noreferrer" }, [
       el("span", { class: "ic" }, [icon("calc")]),
       el("span", { class: "tx" }, [el("span", { class: "t", text: t(UI.calcTitle) }), el("span", { class: "s", text: t(UI.calcSub) })]),
       icon("go", "go")
